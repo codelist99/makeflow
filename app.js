@@ -1,0 +1,3 @@
+const params=new URLSearchParams(location.search),aid=params.get('aid');
+if(aid)document.querySelectorAll('a[href*="makewellness.com"]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('aid',aid);a.href=u});
+document.querySelector('#videoCover button').addEventListener('click',()=>{document.querySelector('#videoCover').innerHTML='<video controls autoplay playsinline poster="https://ik.imagekit.io/fluid/tr:f-auto,q-75,w-1280/980191364/images/4Y54TR/MAKE-HomePageHero_lPi1fY7W5.webp"><source src="https://ik.imagekit.io/fluid/980191364/fluid_beta_site_video_v1__720p__kXpRtCR6Q.mp4" type="video/mp4"></video>';document.querySelector('#videoCover video').style.cssText='width:100%;height:100%;object-fit:cover'});
