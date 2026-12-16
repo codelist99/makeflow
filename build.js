@@ -1,7 +1,7 @@
 const fs=require('fs'),path=require('path');
 const out=path.resolve(__dirname,'dist');
 const banner="For Women 40+ Who've Tried Everything To Lose Weight And Get Lean ➜";
-const headline='<span style="color: var(--color-i9uoip9v6u)">The MAKE Method:</span>&nbsp;When Diet After Diet Failed, 21,000+ Women Over 40 Used This Metabolism-Repair System To Finally Get Toned, Fit Into Their Favorite Clothes, And Feel Like Themselves Again';
+const headline='When Diet After Diet Failed, 21,000+ Women Over 40 Used This Peptide-Repair System To Finally Get Toned, Fit Into Their Favorite Clothes, And Feel Like Themselves Again.';
 const supporting='<u><strong>Recommended by menopause experts:</strong></u>&nbsp;this easy-to-follow nutrition system reverses the damage from years of under-eating—so you can stop the nighttime eating spiral, enjoy food without anxiety, and finally take back control of your body.';
 let html=fs.readFileSync(path.resolve(__dirname,'index.html'),'utf8');
 html=html
